@@ -1,0 +1,19 @@
+school_id,name,students,required_ratio
+S01,SDN Menteng 01,434,25
+S02,SDN Cikini 02,687,25
+S03,SDN Rawamangun 05,293,25
+S04,SDN Sunter 03,518,25
+S05,SDN Kelapa Gading 07,811,25
+S06,SDN Cilincing 04,844,25
+S07,SDN Duren Sawit 06,439,25
+S08,SDN Kramat Jati 08,475,25
+S09,SDN Pasar Minggu 09,672,25
+S10,SDN Tebet 10,905,25
+S11,SDN Setiabudi 11,928,25
+S12,SDN Kemayoran 12,392,25
+S13,SDN Tanah Abang 13,363,25
+S14,SDN Grogol 14,444,25
+S15,SDN Cengkareng 15,918,25
+S16,SDN Kalideres 16,322,25
+S17,SDN Cilandak 17,939,25
+S18,SDN Jagakarsa 18,656,25
